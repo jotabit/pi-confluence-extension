@@ -1,4 +1,4 @@
-# pi-confluence-server
+# Pi Confluence on-prem API extension
 
 Zero-dependency [Pi coding agent](https://pi.dev) extension and skill for **Atlassian Confluence Server / Data Center (7.9+)** REST API v1 (`/rest/api/...`), optimized for AI-assisted knowledge lookup and safe page editing.
 
