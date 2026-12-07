@@ -1,0 +1,34 @@
+{
+  "name": "pi-confluence-server",
+  "version": "0.1.0",
+  "description": "Zero-dependency Pi agent extension and skill for Atlassian Confluence Server / Data Center REST API v1",
+  "type": "module",
+  "private": true,
+  "keywords": [
+    "pi-package",
+    "confluence",
+    "atlassian",
+    "confluence-server"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/confluence.ts"
+    ],
+    "skills": [
+      "./skills/confluence"
+    ]
+  },
+  "scripts": {
+    "test": "BUN_BE_BUN=1 pi test test/*.test.ts",
+    "test:node": "node --test test/*.test.ts",
+    "test:live": "CONFLUENCE_LIVE_TEST=1 BUN_BE_BUN=1 pi test test/live.smoke.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
